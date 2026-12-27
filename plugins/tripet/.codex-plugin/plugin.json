@@ -1,0 +1,30 @@
+{
+  "name": "tripet",
+  "version": "1.0.0",
+  "description": "在 Codex、Claude Code、Antigravity 等 AI 助手中直接调用 Tripet 无限画布、双轨音视频生成与浏览器原生 3D-BOX 空间预演。",
+  "author": {
+    "name": "Tripet AI",
+    "url": "https://www.tripet.top"
+  },
+  "homepage": "https://www.tripet.top/project-center/plugin",
+  "repository": "https://github.com/why242136-byte/tripet-marketplace",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Tripet AI",
+    "shortDescription": "Tripet 无限画布、多模型生成、3D-BOX 运镜与 SlashFX 刀光预演",
+    "longDescription": "连接你的 Tripet 账号后，直接在 Codex / Claude Code / Antigravity / Cursor / OpenClaw 里完成全流程 AI 影视与短剧创作：创建并增量编排可编辑的 Tripet 无限画布、上传本地素材、在经济轨与旗舰轨之间自动比价并受预算上限保护地生成图片/视频/音频、一键规划零安装 WebGL 3D-BOX 精准运镜与 SlashFX 3D 刀光特效，并直接返回画布链接在网页端精修导出。",
+    "developerName": "Tripet AI",
+    "category": "Creativity",
+    "capabilities": ["Read", "Write", "Interactive"],
+    "brandColor": "#38BDF8",
+    "websiteURL": "https://www.tripet.top",
+    "logo": "./assets/tripet-icon.svg",
+    "composerIcon": "./assets/tripet-icon.svg",
+    "defaultPrompt": [
+      "查看我的 Tripet 账户余额、每日预算和最近画布",
+      "帮我建一张 Tripet 无限画布，先报价再生成一条 10 秒产品广告样片",
+      "用 Tripet 3D-BOX 规划一段古装庭院双人对峙 + 青冥剑气刀光的 3 镜空间预演"
+    ]
+  },
+  "mcpServers": "./.mcp.json"
+}
