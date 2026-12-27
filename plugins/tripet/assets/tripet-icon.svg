@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="trpG" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="52%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#0B1120"/>
+  <rect x="2" y="2" width="60" height="60" rx="14" stroke="url(#trpG)" stroke-width="2.5" stroke-opacity="0.7"/>
+  <path d="M16 20H48V27.5H36V48H28V27.5H16V20Z" fill="url(#trpG)"/>
+  <circle cx="46" cy="44" r="5" fill="#34D399"/>
+</svg>
