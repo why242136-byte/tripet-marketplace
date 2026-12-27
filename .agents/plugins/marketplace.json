@@ -1,0 +1,20 @@
+{
+  "name": "tripet",
+  "interface": {
+    "displayName": "Tripet AI"
+  },
+  "plugins": [
+    {
+      "name": "tripet",
+      "source": {
+        "source": "local",
+        "path": "./plugins/tripet"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Creativity"
+    }
+  ]
+}
